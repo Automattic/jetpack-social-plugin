@@ -11,19 +11,19 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-assets/actions.php'
 	),
 	'7372b7fb88a9723cf5b76d456eb0b738' => array(
-		'version' => '9.19.1.0-alpha1796059938',
+		'version' => '9.19.1.0-alpha1796071810',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/actions.php'
 	),
 	'483ab369492aebf2550e8341e3d031c8' => array(
-		'version' => '4.1.1.0',
+		'version' => '4.1.2.0-alpha1796071810',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-licensing/actions.php'
 	),
 	'd9927a8ddcd8b3a40fb28c24213827ff' => array(
-		'version' => '0.90.2.0-alpha1796059938',
+		'version' => '0.90.2.0-alpha1796071810',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/actions.php'
 	),
 	'e6f7f640a6586216432b53e5c9d1b472' => array(
-		'version' => '0.90.2.0-alpha1796059938',
+		'version' => '0.90.2.0-alpha1796071810',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/utilities.php'
 	),
 	'3d6facae188ac62d1f8a943582feb57b' => array(
