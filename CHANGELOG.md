@@ -67,7 +67,6 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Show connection owner names containing characters like & correctly.
 - Connection: Stop showing a connection error notice for a request signature mismatch, which reconnecting rarely fixes.
 - Dashboard: Center notifications at the bottom of the screen over the page content, not under the admin menu edge.
-- Fix sharing settings not saving for custom post types registered late.
 - Fix the missing icon on the remove button of the default image picker.
 - Footer: Show the Features link to administrators only.
 - Format numbers in the site's full locale, so Traditional Chinese sites read 萬 instead of 万.
