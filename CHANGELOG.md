@@ -55,6 +55,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Allow AI agents to share a post when no connections are skipped.
 - Charts: Wait for a chart's size before drawing it, so charts and their legends no longer jump into place as a page loads.
 - Connection: Explain why connecting the site failed instead of showing a raw or generic error.
 - Connection: Fix the connect button staying busy after the connection to WordPress.com fails to start.
