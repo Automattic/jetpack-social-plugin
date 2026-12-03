@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Add abilities that let AI agents list a post's share history and the site's scheduled shares.
 - Block editor: Add a "Social preview" item to the Preview dropdown.
 - Connection: Note that moving a Jetpack plan is an additional step when transferring connection ownership, and link to the support doc on transferring a plan.
 - Connection: Show connection errors on the Connectors card, and keep showing the connection owner when their account connection breaks.
