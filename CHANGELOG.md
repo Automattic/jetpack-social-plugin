@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Block editor: Add a "Social preview" item to the Preview dropdown.
 - Connection: Note that moving a Jetpack plan is an additional step when transferring connection ownership, and link to the support doc on transferring a plan.
 - Connection: Show connection errors on the Connectors card, and keep showing the connection owner when their account connection breaks.
+- Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Connection: Transfer connection ownership to another connected administrator from the Connectors page.
 - My Jetpack: Add an Available filter to the Features list.
 - My Jetpack: Add catalog-controlled Pro offers and preserve existing plan management.
