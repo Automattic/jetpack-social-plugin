@@ -85,6 +85,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix the Learn more, Manage and Connect buttons on recommendation cards, which did nothing.
 - My Jetpack: Fix the Overview showing a product's old status after a feature is switched on or off on the Features tab.
 - My Jetpack: Fix the Security and Growth filters on the Features tab showing no features.
+- My Jetpack: Give each purchase page a heading for screen readers.
 - My Jetpack: Hide other plugins' notices while the setup screen is open, and stop the full-screen layout breaking when another plugin adds an admin body class first.
 - My Jetpack: Keep Connect disabled in Social's details while Social is being turned on or off.
 - My Jetpack: Keep the Help tab's cards inside their column on narrow screens.
