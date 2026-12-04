@@ -104,6 +104,7 @@ This is an alpha version! The changes listed here are not final.
 - Safe Mode: Show the WordPress.com address correctly instead of reversed after Safe Mode checks the connection again.
 - Safe Mode: Stop showing the Safe Mode screen to non-admins once an admin has chosen to stay in Safe Mode.
 - Sharing activity: Focus Cancel first in the Delete confirmation for a scheduled share, so pressing Enter no longer deletes it.
+- Show the Classic editor custom message placeholder as an example when connection templates apply.
 - Stop the upgrade screen from briefly offering Jetpack Complete before Jetpack Pro.
 - Use connection templates when the Classic editor's custom share message is left empty.
 
