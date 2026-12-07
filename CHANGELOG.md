@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
+
 ### Fixed
 - Check media with no recorded file size against each network's limits, instead of asking to upload it again.
 
