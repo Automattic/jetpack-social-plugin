@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
+- Update package dependencies.
 
 ### Fixed
 - Check media with no recorded file size against each network's limits, instead of asking to upload it again.
