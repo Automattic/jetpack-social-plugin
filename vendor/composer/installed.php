@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-admin-ui' => array(
-            'pretty_version' => '0.17.2',
-            'version' => '0.17.2.0',
-            'reference' => '8b058e92cb8cdbe6c9eb1186b1ebf1a4ad18baaa',
+            'pretty_version' => '0.17.3-alpha.1796759114',
+            'version' => '0.17.3.0-alpha1796759114',
+            'reference' => '5ddd757abbe91edfd59b3c88c93ffd33cfef850f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-admin-ui',
             'aliases' => array(),
@@ -94,7 +94,7 @@
         'automattic/jetpack-connection' => array(
             'pretty_version' => '9.20.1',
             'version' => '9.20.1.0',
-            'reference' => '31a0ee2be7412e7dc9e20b6d192ec254e61580d9',
+            'reference' => 'a83a8a9127359434ede95c43cc7b7ba839bea361',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -193,7 +193,7 @@
         'automattic/jetpack-my-jetpack' => array(
             'pretty_version' => '6.23.0-alpha.1796705162',
             'version' => '6.23.0.0-alpha1796705162',
-            'reference' => '3e5759b2963fbc5ed53db5394729fa8c1addd1b8',
+            'reference' => '3d217b1d1ca95f316a462d7be1b13ff937ac741a',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -265,7 +265,7 @@
         'automattic/jetpack-publicize' => array(
             'pretty_version' => '0.91.1',
             'version' => '0.91.1.0',
-            'reference' => 'b57b32d084ca3fd682353cbeeb9be238ce0970b2',
+            'reference' => 'd177ccdfd4bc04e53ca3ae4fcb62a39d95b46761',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-publicize',
             'aliases' => array(),
