@@ -15,6 +15,8 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Check media with no recorded file size against each network's limits, instead of asking to upload it again.
+- Open Graph: Avoid leaving a partial HTML entity at the end of a shortened description, which showed up as "&#8217" in share previews.
+- Social Notes: Fix share titles that ended in a partial HTML entity, or came out broken for long notes in languages such as Japanese.
 
 ## 10.1.0 - 2026-12-04
 ### Added
