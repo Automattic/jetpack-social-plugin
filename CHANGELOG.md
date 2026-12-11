@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 
+### Fixed
+- Show a warning in the dashboard on private WordPress.com sites.
+
 ## 11.0.0 - 2026-12-10
 ### Changed
 - General: Update minimum WordPress version to 7.1, tested up to 7.2. [#55960]
