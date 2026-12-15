@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 
 ### Fixed
+- My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
 - Show a warning in the dashboard on private WordPress.com sites.
 
 ## 11.0.0 - 2026-12-10
