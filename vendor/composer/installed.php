@@ -193,7 +193,7 @@
         'automattic/jetpack-my-jetpack' => array(
             'pretty_version' => '6.23.4-alpha.1797285513',
             'version' => '6.23.4.0-alpha1797285513',
-            'reference' => 'f9b674e77d52ed60987c2332702f6c77c498f299',
+            'reference' => 'f7cff93da6d0d2e56a60840a545ef291df5e7d02',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -209,9 +209,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-plans' => array(
-            'pretty_version' => '0.16.2',
-            'version' => '0.16.2.0',
-            'reference' => 'aebd58cacd9d69ab41a3c2a9b72ef9fde020858b',
+            'pretty_version' => '0.17.0-alpha.1797295251',
+            'version' => '0.17.0.0-alpha1797295251',
+            'reference' => '30d7d5195b8f29723dd978ad22013e506783db3f',
             'type' => 'library',
             'install_path' => __DIR__ . '/../automattic/jetpack-plans',
             'aliases' => array(),
@@ -256,7 +256,7 @@
         'automattic/jetpack-protect-status' => array(
             'pretty_version' => '0.11.4-alpha.1797020856',
             'version' => '0.11.4.0-alpha1797020856',
-            'reference' => 'e44ff60ce5e91e300d8f4f70955ef3fe49f3762d',
+            'reference' => '7f236a50bd3a86d026de77885dbc6db64572b066',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-protect-status',
             'aliases' => array(),
@@ -265,7 +265,7 @@
         'automattic/jetpack-publicize' => array(
             'pretty_version' => '0.91.4-alpha.1797267417',
             'version' => '0.91.4.0-alpha1797267417',
-            'reference' => '4ad35e56763f97a8b0e5c6ccb19c2aede1263c6d',
+            'reference' => '4c11b956b8f2ef5b68e114a09f973da5064c9a71',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-publicize',
             'aliases' => array(),
