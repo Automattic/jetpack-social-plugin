@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
+- My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
 - Show a warning in the dashboard on private WordPress.com sites.
 
 ## 11.0.0 - 2026-12-10
