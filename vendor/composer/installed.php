@@ -238,7 +238,7 @@
         'automattic/jetpack-post-media' => array(
             'pretty_version' => '0.3.7',
             'version' => '0.3.7.0',
-            'reference' => 'bdb04d2e81f873e20d1ed8e368bdc30cefe958a0',
+            'reference' => 'e217d51ca0bdbb3de09922ce036faa996ad0ce71',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-post-media',
             'aliases' => array(),
