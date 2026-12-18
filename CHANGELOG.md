@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 
 ## 11.1.0 - 2026-12-18
