@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 11.2.0-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
+
 ## 11.1.0 - 2026-12-18
 ### Changed
 - Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus. [#55594]
