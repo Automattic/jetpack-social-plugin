@@ -31,7 +31,7 @@
         'automattic/jetpack-admin-ui' => array(
             'pretty_version' => '0.18.2',
             'version' => '0.18.2.0',
-            'reference' => '9e827050756608eac7f5d26a985d434fe02ada91',
+            'reference' => '01c6fe69e4764d1d3a25b1b916781ea4a0b1a214',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-admin-ui',
             'aliases' => array(),
@@ -157,7 +157,7 @@
         'automattic/jetpack-jitm' => array(
             'pretty_version' => '5.1.17',
             'version' => '5.1.17.0',
-            'reference' => 'ab526f4ba8c26b095a34ddc9cc622bfd624842f2',
+            'reference' => 'e044ac0a003a4031c018e6091f091747c67b412f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-jitm',
             'aliases' => array(),
@@ -173,9 +173,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-logo' => array(
-            'pretty_version' => '4.0.3',
-            'version' => '4.0.3.0',
-            'reference' => 'd2769012d1e5f264f70553cc761dcda8f325e539',
+            'pretty_version' => '4.0.4-alpha.1797781081',
+            'version' => '4.0.4.0-alpha1797781081',
+            'reference' => '3bd7458e222628af5510bad48e8af3e55fe30799',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-logo',
             'aliases' => array(),
