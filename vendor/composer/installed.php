@@ -119,9 +119,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-explat' => array(
-            'pretty_version' => '0.6.10',
-            'version' => '0.6.10.0',
-            'reference' => '2dbae10bc49c915b0a6af23faf742ed235cb3f59',
+            'pretty_version' => '0.6.11-alpha.1797867200',
+            'version' => '0.6.11.0-alpha1797867200',
+            'reference' => '1f5603248e2343bacc964fe5002f74bc1f9aa836',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-explat',
             'aliases' => array(),
@@ -193,7 +193,7 @@
         'automattic/jetpack-my-jetpack' => array(
             'pretty_version' => '6.23.7-alpha.1797620457',
             'version' => '6.23.7.0-alpha1797620457',
-            'reference' => 'fc5f70f0ca0e751a0c3fd9d349a50a60e316828a',
+            'reference' => 'c7e57c43ce23e2b730e1301f26e61f2a7ebd47f6',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
