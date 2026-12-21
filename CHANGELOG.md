@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Connection: Warn when the site cannot verify WordPress.com's SSL certificate, and stop recommending a reconnect that cannot fix a failed request.
+
 ### Changed
 - Admin menu: Draw the Jetpack menu icon on WordPress 7.2 and later as an outline with filled bolts, at the same size as the new line icons.
 - Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
