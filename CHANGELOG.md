@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show what your plan includes in a feature's details on the Features tab, instead of free and paid tiers, when you already pay for it.
 
 ### Fixed
+- Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 
 ## 11.1.0 - 2026-12-18
