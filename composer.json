@@ -15,7 +15,7 @@
 		"automattic/jetpack-post-list": "^0.10.18",
 		"automattic/jetpack-publicize": "^0.91.8-alpha",
 		"automattic/jetpack-status": "^7.1.5",
-		"automattic/jetpack-sync": "^5.9.4"
+		"automattic/jetpack-sync": "^5.9.5-alpha"
 	},
 	"require-dev": {
 		"automattic/phpunit-select-config": "^1.0.13",
